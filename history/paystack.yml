@@ -1,7 +1,7 @@
 url: https://staging.fundnation.cloud/api/status?check=paystack
 status: down
 code: 401
-responseTime: 446
-lastUpdated: 2026-12-05T03:57:50.138Z
+responseTime: 552
+lastUpdated: 2026-12-06T03:37:49.437Z
 startTime: 2026-06-24T05:24:38.911Z
 generator: Upptime <https://github.com/upptime/upptime>
