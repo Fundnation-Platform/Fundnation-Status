@@ -1,7 +1,7 @@
 url: https://staging.fundnation.cloud/api/status?check=mailgun
 status: down
 code: 401
-responseTime: 544
-lastUpdated: 2026-12-06T03:38:03.092Z
+responseTime: 535
+lastUpdated: 2026-12-07T03:53:18.127Z
 startTime: 2026-06-24T05:24:39.785Z
 generator: Upptime <https://github.com/upptime/upptime>
