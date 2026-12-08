@@ -1,7 +1,7 @@
 url: https://staging.fundnation.cloud/api/status?check=stripe
 status: down
 code: 401
-responseTime: 535
-lastUpdated: 2026-12-07T03:52:50.910Z
+responseTime: 553
+lastUpdated: 2026-12-08T07:57:36.348Z
 startTime: 2026-06-24T05:24:37.996Z
 generator: Upptime <https://github.com/upptime/upptime>
