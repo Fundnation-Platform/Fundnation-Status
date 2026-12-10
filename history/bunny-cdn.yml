@@ -1,7 +1,7 @@
 url: https://staging.fundnation.cloud/api/status?check=bunny_cdn
 status: down
 code: 401
-responseTime: 351
-lastUpdated: 2026-12-09T07:17:23.722Z
+responseTime: 338
+lastUpdated: 2026-12-10T10:57:28.948Z
 startTime: 2026-06-24T05:24:37.176Z
 generator: Upptime <https://github.com/upptime/upptime>
