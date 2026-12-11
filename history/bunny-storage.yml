@@ -1,7 +1,7 @@
 url: https://staging.fundnation.cloud/api/status?check=bunny_storage
 status: down
 code: 401
-responseTime: 340
-lastUpdated: 2026-12-10T10:57:15.898Z
+responseTime: 475
+lastUpdated: 2026-12-11T11:52:14.795Z
 startTime: 2026-06-24T05:24:36.397Z
 generator: Upptime <https://github.com/upptime/upptime>
