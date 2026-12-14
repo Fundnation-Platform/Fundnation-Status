@@ -1,7 +1,7 @@
 url: https://staging.fundnation.cloud/api/status?check=freecurrency_api
 status: down
 code: 401
-responseTime: 407
-lastUpdated: 2026-12-13T09:53:39.229Z
+responseTime: 510
+lastUpdated: 2026-12-14T10:20:37.674Z
 startTime: 2026-06-24T05:24:42.599Z
 generator: Upptime <https://github.com/upptime/upptime>
