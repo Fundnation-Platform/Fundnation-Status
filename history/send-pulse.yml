@@ -1,7 +1,7 @@
 url: https://staging.fundnation.cloud/api/status?check=sendpulse
 status: down
 code: 401
-responseTime: 402
-lastUpdated: 2026-12-13T09:53:12.703Z
+responseTime: 511
+lastUpdated: 2026-12-14T10:20:10.460Z
 startTime: 2026-06-24T05:24:40.874Z
 generator: Upptime <https://github.com/upptime/upptime>
